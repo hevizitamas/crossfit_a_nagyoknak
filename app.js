@@ -26,7 +26,7 @@
     return `
       <div class="exercise">
         <div>
-          <div class="exercise-name">${escapeHtml(exercise.name)}</div>
+          <div class="exercise-name">${hasDemo ? `<a class="movement-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(exercise.name)}</a>` : escapeHtml(exercise.name)}</div>
           ${exercise.detail ? `<div class="exercise-detail">${escapeHtml(exercise.detail)}</div>` : ""}
         </div>
         ${hasDemo ? `<a class="demo-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">VIDEÓ ↗</a>` : ""}
