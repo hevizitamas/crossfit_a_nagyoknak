@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111511"><title>Edzői szerkesztés | CrossFit Training</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .editor-wrap{max-width:760px;margin:70px auto 90px}.editor-wrap h1{font:700 clamp(38px,7vw,64px)/1 "Space Grotesk",sans-serif;letter-spacing:-3px;margin:0 0 15px}.editor-wrap>p{color:var(--muted)}.editor-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;margin:20px 0}.editor-card h2{font-size:20px;margin-bottom:12px}.editor-card li{padding:6px 0;color:#d4dbd0;font-size:14px}.edit-link{display:inline-flex;margin-top:14px;background:var(--lime);color:#182014;text-decoration:none;font-weight:800;border-radius:9px;padding:13px 17px;font-size:13px}.warning{font-size:12px;color:var(--muted);border-left:3px solid var(--lime);padding:9px 13px;margin-top:18px}
+  </style>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar"><a class="brand" href="./"><span class="brand-mark">CF</span><span class="brand-name">TRAINING<span>COACH AREA</span></span></a><a href="./" class="topbar-tag">← SPORTOLÓI OLDAL</a></header>
+    <main class="editor-wrap">
+      <p class="eyebrow">COACH WORKSPACE</p>
+      <h1>Edzői szerkesztés<span style="color:var(--lime)">.</span></h1>
+      <p>Az edzésadatokat a GitHub tárolja. A mentéshez GitHub-fiókkal kell belépned, és szerkesztési jogosultsággal kell rendelkezned a tárolóhoz.</p>
+      <section class="editor-card">
+        <h2>Heti edzések frissítése</h2>
+        <ol>
+          <li>Nyisd meg az edzésadatok szerkesztését.</li>
+          <li>A <code>weeks</code> tömbben módosítsd az aktuális hetet, vagy adj hozzá új hetet.</li>
+          <li>A gyakorlatokhoz a <code>demoUrl</code> mezőben adj meg videólinket.</li>
+          <li>Nyomd meg a <strong>Commit changes</strong> gombot.</li>
+          <li>A weboldal automatikusan újrapublikálódik a GitHub Actions futása után.</li>
+        </ol>
+        <a class="edit-link" href="https://github.com/hevizitamas/crossfit_a_nagyoknak/edit/main/data/workouts.json" target="_blank" rel="noopener noreferrer">EDZÉSEK SZERKESZTÉSE A GITHUBON ↗</a>
+        <p class="warning">A sportolói oldal csak megjelenítést biztosít. Ez a szerkesztési hivatkozás GitHub-belépést és írási jogosultságot igényel. Ne adj ki személyes hozzáférési tokent, és ne építsünk titkos kulcsot a nyilvános weboldalba.</p>
+      </section>
+      <section class="editor-card">
+        <h2>Automatikus publikálás</h2>
+        <p style="color:var(--muted);font-size:13px">Minden mentés után a GitHub Actions publikálja a friss változatot. A frissítéshez nem kell új sportolói linket küldened.</p>
+        <a href="https://github.com/hevizitamas/crossfit_a_nagyoknak/actions" target="_blank" rel="noopener noreferrer">Publikálási folyamat állapota ↗</a>
+      </section>
+    </main>
+    <footer class="footer"><span>CROSSFIT TRAINING · COACH AREA</span><span>PRIVATE WRITE ACCESS</span></footer>
+  </div>
+</body>
+</html>
