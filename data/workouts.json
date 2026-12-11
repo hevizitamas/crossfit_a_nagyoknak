@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-12-11",
+  "weeks": [
+    {
+      "id": "2026-w51",
+      "label": "WEEK 51 · DEMO",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-20",
+      "isCurrent": true,
+      "isDemo": true,
+      "workouts": [
+        {
+          "day": "HÉTFŐ · DEC 14.",
+          "title": "Strength & Conditioning",
+          "description": "Guggolásfókuszú erőfejlesztés, majd rövid, intenzív kondicionáló rész.",
+          "tags": [
+            "STRENGTH",
+            "METCON",
+            "60 MIN"
+          ],
+          "blocks": [
+            {
+              "title": "A · STRENGTH",
+              "subtitle": "Back Squat · 5 sets",
+              "instructions": "5 sorozat, minden sorozat között 2 perc pihenő. A munkasúly legyen kontrollált és technikás.",
+              "exercises": [
+                {
+                  "name": "Back Squat",
+                  "detail": "5 × 5 reps",
+                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+back+squat+movement+demo"
+                },
+                {
+                  "name": "Goblet Squat",
+                  "detail": "3 × 10 reps · könnyű levezető sorozat",
+                  "demoUrl": "https://www.youtube.com/results?search_query=goblet+squat+exercise+demo"
+                }
+              ]
+            },
+            {
+              "title": "B · METCON",
+              "subtitle": "For time · 12 min cap",
+              "instructions": "4 kör időre. Egyenletes tempó, végig szabályos kivitelezés.",
+              "exercises": [
+                {
+                  "name": "Box Jump",
+                  "detail": "10 reps",
+                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+box+jump+movement+demo"
+                },
+                {
+                  "name": "Dumbbell Snatch",
+                  "detail": "12 reps · váltott kar",
+                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+dumbbell+snatch+movement+demo"
+                },
+                {
+                  "name": "AbMat Sit-Up",
+                  "detail": "15 reps",
+                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+abmat+sit+up+demo"
+                }
+              ]
+            },
+            {
+              "title": "C · COOL DOWN",
+              "subtitle": "Mobility · 5 min",
+              "instructions": "Nyugodt légzés és kontrollált mozgástartomány.",
+              "exercises": [
+                {
+                  "name": "Couch Stretch",
+                  "detail": "45 sec / oldal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=couch+stretch+demo"
+                },
+                {
+                  "name": "Ankle Mobility",
+                  "detail": "60 sec / oldal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=ankle+mobility+drill+demo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": "SZERDA · DEC 16.",
+          "title": "Engine & Gymnastics",
+          "description": "Aerob kapacitás és gimnasztikai alapok, jól mérhető intervallumokkal.",
+          "tags": [
+            "ENGINE",
+            "GYMNASTICS",
+            "55 MIN"
+          ],
+          "blocks": [
+            {
+              "title": "A · SKILL WORK",
+              "subtitle": "Gymnastics technique · 10 min",
+              "instructions": "Technikafókusz: minden ismétlés legyen tiszta, ne menj bukásig.",
+              "exercises": [
+                {
+                  "name": "Strict Pull-Up",
+                  "detail": "5 × 4 reps vagy skálázott változat",
+                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+strict+pull+up+tutorial"
+                },
+                {
+                  "name": "Hollow Hold",
+                  "detail": "4 × 20 sec",
+                  "demoUrl": "https://www.youtube.com/results?search_query=hollow+body+hold+exercise+demo"
+                }
+              ]
+            },
+            {
+              "title": "B · EMOM 15′",
+              "subtitle": "Every minute on the minute",
+              "instructions": "15 perc, 5 körben ismételve. A fennmaradó idő pihenő.",
+              "exercises": [
+                {
+                  "name": "Row",
+                  "detail": "1. perc · 12/10 cal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=Concept2+rowing+technique+demo"
+                },
+                {
+                  "name": "Push-Up",
+                  "detail": "2. perc · 12 reps",
+                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+push+up+standard+demo"
+                },
+                {
+                  "name": "Kettlebell Swing",
+                  "detail": "3. perc · 15 reps",
+                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+kettlebell+swing+demo"
+                }
+              ]
+            },
+            {
+              "title": "C · ACCESSORY",
+              "subtitle": "Core · 3 rounds",
+              "instructions": "Fókusz a törzsstabilitáson, kapkodás nélkül.",
+              "exercises": [
+                {
+                  "name": "Dead Bug",
+                  "detail": "10 reps / oldal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=dead+bug+core+exercise+demo"
+                },
+                {
+                  "name": "Side Plank",
+                  "detail": "30 sec / oldal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=side+plank+exercise+demo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": "PÉNTEK · DEC 18.",
+          "title": "Partner Workout",
+          "description": "Páros, szinkronizált munka. Osszátok be a feladatokat, és tartsátok fenn a folyamatos mozgást.",
+          "tags": [
+            "PARTNER",
+            "TEAMWORK",
+            "35 MIN"
+          ],
+          "blocks": [
+            {
+              "title": "A · WARM-UP",
+              "subtitle": "2 rounds · easy pace",
+              "instructions": "Közösen végezzétek, fokozatosan növelve az intenzitást.",
+              "exercises": [
+                {
+                  "name": "Inchworm",
+                  "detail": "6 reps",
+                  "demoUrl": "https://www.youtube.com/results?search_query=inchworm+exercise+demo"
+                },
+                {
+                  "name": "Air Squat",
+                  "detail": "15 reps",
+                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+air+squat+demo"
+                }
+              ]
+            },
+            {
+              "title": "B · PARTNER WOD",
+              "subtitle": "AMRAP 24 min · You go, I go",
+              "instructions": "A párok felváltva dolgoznak. Egyik partner dolgozik, a másik pihen vagy számol.",
+              "exercises": [
+                {
+                  "name": "Wall Ball",
+                  "detail": "20 reps",
+                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+wall+ball+shot+demo"
+                },
+                {
+                  "name": "Burpee Over Line",
+                  "detail": "12 reps",
+                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+burpee+over+line+demo"
+                },
+                {
+                  "name": "Bike Erg",
+                  "detail": "15/12 cal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=Concept2+bikeerg+technique+demo"
+                }
+              ]
+            },
+            {
+              "title": "C · FINISHER",
+              "subtitle": "Team core · 4 min",
+              "instructions": "Váltott munka, végig kontrollált törzstartással.",
+              "exercises": [
+                {
+                  "name": "Plank Shoulder Tap",
+                  "detail": "20 alternating reps",
+                  "demoUrl": "https://www.youtube.com/results?search_query=plank+shoulder+tap+exercise+demo"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
