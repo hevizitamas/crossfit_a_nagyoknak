@@ -4,206 +4,401 @@
   "weeks": [
     {
       "id": "2026-w51",
-      "label": "WEEK 51 · DEMO",
+      "label": "WEEK 51 · DEMO HÉT",
       "startDate": "2026-12-14",
       "endDate": "2026-12-20",
       "isCurrent": true,
       "isDemo": true,
       "workouts": [
         {
-          "day": "HÉTFŐ · DEC 14.",
-          "title": "Strength & Conditioning",
-          "description": "Guggolásfókuszú erőfejlesztés, majd rövid, intenzív kondicionáló rész.",
+          "day": "HÉTFŐ · 1. EDZÉS",
+          "title": "Engine & Base",
+          "description": "Hosszabb, egyenletes gépes kondicionálás az edzés elején; utána rövid törzs- és kiegészítő munka.",
           "tags": [
-            "STRENGTH",
-            "METCON",
-            "60 MIN"
+            "ENGINE",
+            "28′ EMOM",
+            "55–60 PERC"
           ],
           "blocks": [
             {
-              "title": "A · STRENGTH",
-              "subtitle": "Back Squat · 5 sets",
-              "instructions": "5 sorozat, minden sorozat között 2 perc pihenő. A munkasúly legyen kontrollált és technikás.",
+              "title": "A · WARM-UP",
+              "subtitle": "8 min · 2 könnyű kör",
+              "instructions": "Fokozatos, laza ráhangolás. Az utolsó percben könnyedén kezdd el a saját ergométereden, majd válts át a kijelölt gépre.",
               "exercises": [
                 {
-                  "name": "Back Squat",
-                  "detail": "5 × 5 reps",
-                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+back+squat+movement+demo"
+                  "name": "Air Squat",
+                  "detail": "10 ismétlés",
+                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit%20air%20squat%20demo"
                 },
                 {
-                  "name": "Goblet Squat",
-                  "detail": "3 × 10 reps · könnyű levezető sorozat",
-                  "demoUrl": "https://www.youtube.com/results?search_query=goblet+squat+exercise+demo"
+                  "name": "Reverse Lunge",
+                  "detail": "6/oldal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=reverse%20lunge%20exercise%20demo"
+                },
+                {
+                  "name": "Inchworm",
+                  "detail": "5 ismétlés",
+                  "demoUrl": "https://www.youtube.com/results?search_query=inchworm%20exercise%20demo"
+                },
+                {
+                  "name": "Plank Shoulder Tap",
+                  "detail": "8/oldal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=plank%20shoulder%20tap%20demo"
+                },
+                {
+                  "name": "Easy Erg Warm-Up",
+                  "detail": "60 sec, könnyű tempó; kijelölt gépen",
+                  "demoUrl": "https://www.youtube.com/results?search_query=Concept2%20erg%20easy%20warm%20up"
+                }
+              ]
+            },
+            {
+              "title": "B · ENGINE",
+              "subtitle": "EMOM 28′ · 7 kör a 4 perces ciklusból",
+              "instructions": "1. perc: Echo Bike. 2. perc: Row. 3. perc: BikeErg. 4. perc: pihenő. 3 főnél induljatok külön gépről, és minden munkaperc után rotáljatok; legfeljebb 1 Echo Bike, 1 evező és 1 BikeErg legyen használatban. 1–2 főnél az üres állomás kimarad. A kalóriamennyiség 45–50 mp-en belül legyen kész; ha ez nem tartható, csökkentsd 2 kalóriával.",
+              "exercises": [
+                {
+                  "name": "Echo Bike",
+                  "detail": "12/10 cal · 1. perc",
+                  "demoUrl": "https://www.youtube.com/results?search_query=Echo%20Bike%20calories%20demo"
+                },
+                {
+                  "name": "Row",
+                  "detail": "13/11 cal · 2. perc",
+                  "demoUrl": "https://www.youtube.com/results?search_query=Concept2%20rowing%20technique"
+                },
+                {
+                  "name": "BikeErg",
+                  "detail": "14/12 cal · 3. perc",
+                  "demoUrl": "https://www.youtube.com/results?search_query=Concept2%20BikeErg%20technique"
+                },
+                {
+                  "name": "Rest",
+                  "detail": "4. perc",
+                  "demoUrl": "https://www.youtube.com/results?search_query=rest%20interval%20training"
+                }
+              ]
+            },
+            {
+              "title": "C · CORE",
+              "subtitle": "EMOM 6′ · 3 kör",
+              "instructions": "1. perc Hollow Hold, 2. perc Superman Hold. A súlyozott GHD-tartás csak akkor válaszd, ha a gép szabad; három főnél a többiek maradjanak a talajon végzett változatnál.",
+              "exercises": [
+                {
+                  "name": "Hollow Hold",
+                  "detail": "40 sec",
+                  "demoUrl": "https://www.youtube.com/results?search_query=hollow%20body%20hold%20exercise%20demo"
+                },
+                {
+                  "name": "Superman Hold",
+                  "detail": "40 sec · alapváltozat",
+                  "demoUrl": "https://www.youtube.com/results?search_query=superman%20hold%20exercise%20demo"
+                },
+                {
+                  "name": "Weighted GHD Back Extension Hold",
+                  "detail": "30–40 sec @10–15 kg · opcionális",
+                  "demoUrl": "https://www.youtube.com/results?search_query=weighted%20GHD%20back%20extension%20hold%20demo"
+                }
+              ]
+            },
+            {
+              "title": "D · ACCESSORY",
+              "subtitle": "3 kör · kontrollált tempó",
+              "instructions": "Az egykezes DB minden gyakorlatnál ugyanaz lehet. Pihenj szükség szerint, ne menj bukásig. Becsült idő: 9–10 perc.",
+              "exercises": [
+                {
+                  "name": "Single-Arm Dumbbell Floor Press",
+                  "detail": "10/oldal @20–22,5 kg",
+                  "demoUrl": "https://www.youtube.com/results?search_query=single%20arm%20dumbbell%20floor%20press%20demo"
+                },
+                {
+                  "name": "Kettlebell Side Bend",
+                  "detail": "10/oldal @24–28 kg",
+                  "demoUrl": "https://www.youtube.com/results?search_query=kettlebell%20side%20bend%20demo"
+                },
+                {
+                  "name": "Bulgarian Split Squat",
+                  "detail": "8/oldal · saját testsúly vagy 1 DB @10–16 kg",
+                  "demoUrl": "https://www.youtube.com/results?search_query=Bulgarian%20split%20squat%20dumbbell%20demo"
+                }
+              ]
+            },
+            {
+              "title": "E · COOL-DOWN",
+              "subtitle": "4 min · könnyű levezetés",
+              "instructions": "Lassítsd a légzést, tartsd kényelmesen a nyújtásokat.",
+              "exercises": [
+                {
+                  "name": "Couch Stretch",
+                  "detail": "45 sec/oldal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=couch%20stretch%20demo"
+                },
+                {
+                  "name": "Child’s Pose",
+                  "detail": "60 sec",
+                  "demoUrl": "https://www.youtube.com/results?search_query=child%20pose%20stretch%20demo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": "SZERDA · 2. EDZÉS",
+          "title": "Single DB Conditioning",
+          "description": "Gépek nélküli, 24 perces metcon egyetlen kézisúlyzóval sportolónként; közben a kardiópark szabad marad.",
+          "tags": [
+            "METCON",
+            "24′ AMRAP",
+            "50–55 PERC"
+          ],
+          "blocks": [
+            {
+              "title": "A · WARM-UP",
+              "subtitle": "8 min · 2 könnyű kör",
+              "instructions": "Folyamatos, kényelmes mozgás; a váll és a csípő kapjon fokozatos előkészítést.",
+              "exercises": [
+                {
+                  "name": "Cossack Squat",
+                  "detail": "6 váltott ismétlés",
+                  "demoUrl": "https://www.youtube.com/results?search_query=Cossack%20squat%20demo"
+                },
+                {
+                  "name": "Bird Dog",
+                  "detail": "8/oldal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=bird%20dog%20exercise%20demo"
+                },
+                {
+                  "name": "Glute Bridge",
+                  "detail": "10 ismétlés",
+                  "demoUrl": "https://www.youtube.com/results?search_query=glute%20bridge%20exercise%20demo"
+                },
+                {
+                  "name": "Scapular Push-Up",
+                  "detail": "8 ismétlés",
+                  "demoUrl": "https://www.youtube.com/results?search_query=scapular%20push%20up%20demo"
+                },
+                {
+                  "name": "Arm Circle",
+                  "detail": "10 előre + 10 hátra",
+                  "demoUrl": "https://www.youtube.com/results?search_query=arm%20circles%20warm%20up%20demo"
                 }
               ]
             },
             {
               "title": "B · METCON",
-              "subtitle": "For time · 12 min cap",
-              "instructions": "4 kör időre. Egyenletes tempó, végig szabályos kivitelezés.",
+              "subtitle": "AMRAP 24′ · kör + ismétlés",
+              "instructions": "Egyetlen DB-t használj minden DB-gyakorlathoz; javasolt súly 20–22,5 kg. Váltott karos C&J-nél az ismétlésszám összesen értendő. Tarts egyenletes tempót, és csak akkor növeld a súlyt, ha a 24 perc alatt végig szabályos marad a mozgás. Sportolónként 1 DB szükséges; kardiógép nem kell.",
               "exercises": [
                 {
-                  "name": "Box Jump",
-                  "detail": "10 reps",
-                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+box+jump+movement+demo"
+                  "name": "Single Dumbbell Clean & Jerk",
+                  "detail": "10 váltott ismétlés @20–22,5 kg",
+                  "demoUrl": "https://www.youtube.com/results?search_query=single%20dumbbell%20clean%20and%20jerk%20demo"
                 },
                 {
-                  "name": "Dumbbell Snatch",
-                  "detail": "12 reps · váltott kar",
-                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+dumbbell+snatch+movement+demo"
+                  "name": "Hand-Release Push-Up",
+                  "detail": "10 ismétlés",
+                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit%20hand%20release%20push%20up%20demo"
                 },
                 {
-                  "name": "AbMat Sit-Up",
-                  "detail": "15 reps",
-                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+abmat+sit+up+demo"
-                }
-              ]
-            },
-            {
-              "title": "C · COOL DOWN",
-              "subtitle": "Mobility · 5 min",
-              "instructions": "Nyugodt légzés és kontrollált mozgástartomány.",
-              "exercises": [
-                {
-                  "name": "Couch Stretch",
-                  "detail": "45 sec / oldal",
-                  "demoUrl": "https://www.youtube.com/results?search_query=couch+stretch+demo"
+                  "name": "Dumbbell Goblet Squat",
+                  "detail": "12 ismétlés @20–22,5 kg",
+                  "demoUrl": "https://www.youtube.com/results?search_query=dumbbell%20goblet%20squat%20demo"
                 },
                 {
-                  "name": "Ankle Mobility",
-                  "detail": "60 sec / oldal",
-                  "demoUrl": "https://www.youtube.com/results?search_query=ankle+mobility+drill+demo"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "day": "SZERDA · DEC 16.",
-          "title": "Engine & Gymnastics",
-          "description": "Aerob kapacitás és gimnasztikai alapok, jól mérhető intervallumokkal.",
-          "tags": [
-            "ENGINE",
-            "GYMNASTICS",
-            "55 MIN"
-          ],
-          "blocks": [
-            {
-              "title": "A · SKILL WORK",
-              "subtitle": "Gymnastics technique · 10 min",
-              "instructions": "Technikafókusz: minden ismétlés legyen tiszta, ne menj bukásig.",
-              "exercises": [
-                {
-                  "name": "Strict Pull-Up",
-                  "detail": "5 × 4 reps vagy skálázott változat",
-                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+strict+pull+up+tutorial"
-                },
-                {
-                  "name": "Hollow Hold",
-                  "detail": "4 × 20 sec",
-                  "demoUrl": "https://www.youtube.com/results?search_query=hollow+body+hold+exercise+demo"
-                }
-              ]
-            },
-            {
-              "title": "B · EMOM 15′",
-              "subtitle": "Every minute on the minute",
-              "instructions": "15 perc, 5 körben ismételve. A fennmaradó idő pihenő.",
-              "exercises": [
-                {
-                  "name": "Row",
-                  "detail": "1. perc · 12/10 cal",
-                  "demoUrl": "https://www.youtube.com/results?search_query=Concept2+rowing+technique+demo"
-                },
-                {
-                  "name": "Push-Up",
-                  "detail": "2. perc · 12 reps",
-                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+push+up+standard+demo"
-                },
-                {
-                  "name": "Kettlebell Swing",
-                  "detail": "3. perc · 15 reps",
-                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+kettlebell+swing+demo"
+                  "name": "Single Dumbbell Devil Press",
+                  "detail": "6 ismétlés · 3/oldal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=single%20dumbbell%20devil%20press%20demo"
                 }
               ]
             },
             {
               "title": "C · ACCESSORY",
-              "subtitle": "Core · 3 rounds",
-              "instructions": "Fókusz a törzsstabilitáson, kapkodás nélkül.",
+              "subtitle": "3 kör · nem időre",
+              "instructions": "Pihenj 30–45 sec a gyakorlatok között. Kiegészítő blokk, maradjon legalább 2 ismétlés tartalékban.",
               "exercises": [
                 {
-                  "name": "Dead Bug",
-                  "detail": "10 reps / oldal",
-                  "demoUrl": "https://www.youtube.com/results?search_query=dead+bug+core+exercise+demo"
+                  "name": "Band Triceps Pressdown",
+                  "detail": "12–15 ismétlés",
+                  "demoUrl": "https://www.youtube.com/results?search_query=resistance%20band%20triceps%20pressdown%20demo"
                 },
                 {
-                  "name": "Side Plank",
-                  "detail": "30 sec / oldal",
-                  "demoUrl": "https://www.youtube.com/results?search_query=side+plank+exercise+demo"
+                  "name": "Kettlebell Side Bend",
+                  "detail": "10/oldal @24–28 kg",
+                  "demoUrl": "https://www.youtube.com/results?search_query=kettlebell%20side%20bend%20demo"
+                }
+              ]
+            },
+            {
+              "title": "D · FINISHER",
+              "subtitle": "EMOM 6′ · 3 kör",
+              "instructions": "1. perc: Wall Sit. 2. perc: L-Sit Hold. Az L-sit tartható párhuzamosítókon vagy a talajon, szükség esetén tuck változatban.",
+              "exercises": [
+                {
+                  "name": "Wall Sit",
+                  "detail": "45 sec",
+                  "demoUrl": "https://www.youtube.com/results?search_query=wall%20sit%20exercise%20demo"
+                },
+                {
+                  "name": "L-Sit Hold",
+                  "detail": "30–40 sec",
+                  "demoUrl": "https://www.youtube.com/results?search_query=L%20sit%20hold%20demo"
+                }
+              ]
+            },
+            {
+              "title": "E · COOL-DOWN",
+              "subtitle": "4 min · könnyű levezetés",
+              "instructions": "Nyugodt légzés, fájdalommentes mozgástartomány.",
+              "exercises": [
+                {
+                  "name": "Doorway Chest Stretch",
+                  "detail": "45 sec/oldal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=doorway%20chest%20stretch%20demo"
+                },
+                {
+                  "name": "Standing Quad Stretch",
+                  "detail": "45 sec/oldal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=standing%20quadriceps%20stretch%20demo"
                 }
               ]
             }
           ]
         },
         {
-          "day": "PÉNTEK · DEC 18.",
-          "title": "Partner Workout",
-          "description": "Páros, szinkronizált munka. Osszátok be a feladatokat, és tartsátok fenn a folyamatos mozgást.",
+          "day": "PÉNTEK · 3. EDZÉS",
+          "title": "Gymnastics & Aerobic",
+          "description": "Hosszabb, gépmentes kondicionálás futással és gimnasztikával; az alternatívák minden nehezebb skill mellett szerepelnek.",
           "tags": [
-            "PARTNER",
-            "TEAMWORK",
-            "35 MIN"
+            "GYMNASTICS",
+            "26′ AMRAP",
+            "50–55 PERC"
           ],
           "blocks": [
             {
               "title": "A · WARM-UP",
-              "subtitle": "2 rounds · easy pace",
-              "instructions": "Közösen végezzétek, fokozatosan növelve az intenzitást.",
+              "subtitle": "8 min · 2 könnyű kör",
+              "instructions": "Könnyed tempóban dolgozz, majd a rig előtt próbálj néhány könnyű, technikás ismétlést.",
               "exercises": [
                 {
-                  "name": "Inchworm",
-                  "detail": "6 reps",
-                  "demoUrl": "https://www.youtube.com/results?search_query=inchworm+exercise+demo"
+                  "name": "World’s Greatest Stretch",
+                  "detail": "5/oldal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=world%20greatest%20stretch%20demo"
                 },
                 {
-                  "name": "Air Squat",
-                  "detail": "15 reps",
-                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+air+squat+demo"
+                  "name": "Good Morning",
+                  "detail": "10 ismétlés, saját testsúllyal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=bodyweight%20good%20morning%20exercise%20demo"
+                },
+                {
+                  "name": "Lateral Lunge",
+                  "detail": "6/oldal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=lateral%20lunge%20demo"
+                },
+                {
+                  "name": "Jumping Jack",
+                  "detail": "20 ismétlés",
+                  "demoUrl": "https://www.youtube.com/results?search_query=jumping%20jack%20demo"
+                },
+                {
+                  "name": "Dead Hang",
+                  "detail": "20 sec, kényelmes fogással",
+                  "demoUrl": "https://www.youtube.com/results?search_query=dead%20hang%20exercise%20demo"
                 }
               ]
             },
             {
-              "title": "B · PARTNER WOD",
-              "subtitle": "AMRAP 24 min · You go, I go",
-              "instructions": "A párok felváltva dolgoznak. Egyik partner dolgozik, a másik pihen vagy számol.",
+              "title": "B · CONDITIONING",
+              "subtitle": "AMRAP 26′ · egyenletes tempó",
+              "instructions": "Minden körben válassz egy-egy gimnasztikai változatot a főgyakorlatok vagy a skálázások közül. Ha csak egy rig-állomás szabad, 20–30 mp eltéréssel induljatok. Bar Muscle-Upból egyszerre legfeljebb 2 ismétlés legyen; ne menj bukásig. Futás helyett végezhető 10×10 m shuttle run.",
               "exercises": [
                 {
-                  "name": "Wall Ball",
-                  "detail": "20 reps",
-                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+wall+ball+shot+demo"
+                  "name": "Run",
+                  "detail": "200 m",
+                  "demoUrl": "https://www.youtube.com/results?search_query=200m%20run%20technique"
                 },
                 {
-                  "name": "Burpee Over Line",
-                  "detail": "12 reps",
-                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit+burpee+over+line+demo"
+                  "name": "Shuttle Run",
+                  "detail": "10×10 m · futás alternatíva",
+                  "demoUrl": "https://www.youtube.com/results?search_query=10%20meter%20shuttle%20run%20demo"
                 },
                 {
-                  "name": "Bike Erg",
-                  "detail": "15/12 cal",
-                  "demoUrl": "https://www.youtube.com/results?search_query=Concept2+bikeerg+technique+demo"
+                  "name": "Handstand Push-Up",
+                  "detail": "8 ismétlés",
+                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit%20handstand%20push%20up%20demo"
+                },
+                {
+                  "name": "Pike Push-Up",
+                  "detail": "8–10 ismétlés · HSPU alternatíva",
+                  "demoUrl": "https://www.youtube.com/results?search_query=pike%20push%20up%20demo"
+                },
+                {
+                  "name": "Toes-to-Bar",
+                  "detail": "10 ismétlés",
+                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit%20toes%20to%20bar%20demo"
+                },
+                {
+                  "name": "Toes-to-Ring",
+                  "detail": "10 ismétlés · TTB alternatíva",
+                  "demoUrl": "https://www.youtube.com/results?search_query=toes%20to%20rings%20demo"
+                },
+                {
+                  "name": "Hanging Knee Raise",
+                  "detail": "10–12 ismétlés · TTB skálázás",
+                  "demoUrl": "https://www.youtube.com/results?search_query=hanging%20knee%20raise%20demo"
+                },
+                {
+                  "name": "Bar Muscle-Up",
+                  "detail": "2 ismétlés · egyszerre legfeljebb 2",
+                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit%20bar%20muscle%20up%20demo"
+                },
+                {
+                  "name": "Chest-to-Bar Pull-Up",
+                  "detail": "4 ismétlés · BMU alternatíva",
+                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit%20chest%20to%20bar%20pull%20up%20demo"
+                },
+                {
+                  "name": "Pull-Up",
+                  "detail": "6 ismétlés · BMU alternatíva",
+                  "demoUrl": "https://www.youtube.com/results?search_query=CrossFit%20pull%20up%20demo"
                 }
               ]
             },
             {
-              "title": "C · FINISHER",
-              "subtitle": "Team core · 4 min",
-              "instructions": "Váltott munka, végig kontrollált törzstartással.",
+              "title": "C · ACCESSORY",
+              "subtitle": "3 kör · 9–11 min",
+              "instructions": "Egy DB sportolónként. A sorozatok legyenek tiszták és kontrolláltak; pihenj 30–45 sec-et, ha szükséges.",
               "exercises": [
                 {
-                  "name": "Plank Shoulder Tap",
-                  "detail": "20 alternating reps",
-                  "demoUrl": "https://www.youtube.com/results?search_query=plank+shoulder+tap+exercise+demo"
+                  "name": "EZ-Bar Strict Biceps Curl",
+                  "detail": "12 ismétlés @15–20 kg",
+                  "demoUrl": "https://www.youtube.com/results?search_query=EZ%20bar%20strict%20biceps%20curl%20demo"
+                },
+                {
+                  "name": "Single-Arm Dumbbell Row",
+                  "detail": "10/oldal @20–22,5 kg",
+                  "demoUrl": "https://www.youtube.com/results?search_query=single%20arm%20dumbbell%20row%20demo"
+                },
+                {
+                  "name": "Dumbbell Step-Up",
+                  "detail": "8/oldal · ugyanazzal a DB-vel, alacsony dobozra",
+                  "demoUrl": "https://www.youtube.com/results?search_query=dumbbell%20step%20up%20exercise%20demo"
+                }
+              ]
+            },
+            {
+              "title": "D · COOL-DOWN",
+              "subtitle": "4 min · könnyű levezetés",
+              "instructions": "A vállat, a csípőt és a combhajlítót lazítsd, minden nyújtás maradjon kényelmes.",
+              "exercises": [
+                {
+                  "name": "Lat Stretch",
+                  "detail": "45 sec/oldal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=lat%20stretch%20exercise%20demo"
+                },
+                {
+                  "name": "Hamstring Stretch",
+                  "detail": "45 sec/oldal",
+                  "demoUrl": "https://www.youtube.com/results?search_query=hamstring%20stretch%20demo"
                 }
               ]
             }
