@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111511">
+  <meta name="description" content="Heti CrossFit edzéstervek, blokkok és gyakorlatbemutatók.">
+  <title>CrossFit Training | Heti program</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="CrossFit Training kezdőlap">
+        <span class="brand-mark">CF</span>
+        <span class="brand-name">TRAINING<span>PROGRAM</span></span>
+      </a>
+      <span class="topbar-tag"><span class="live-dot"></span> WEEKLY PROGRAMMING</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">YOUR WORKOUT STARTS HERE</p>
+          <h1>Train with<br><em>purpose.</em></h1>
+          <p class="hero-subtitle">A heti edzések egy helyen. Nézd át a blokkokat, és nyisd meg a gyakorlatokat bemutató videókat egyetlen koppintással.</p>
+          <div class="hero-meta">
+            <span class="meta-chip"><span class="meta-icon">▦</span> Heti 3 edzés</span>
+            <span class="meta-chip"><span class="meta-icon">↗</span> Videós segítség</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+          <div class="art-center"><span>SHOW UP.</span><strong>DO<br>THE<br>WORK.</strong></div>
+          <span class="art-index">CF / 001</span>
+        </div>
+      </section>
+
+      <section class="week-section" aria-labelledby="week-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE PLAN</p>
+            <h2 id="week-heading">Heti program<span class="heading-dot">.</span></h2>
+          </div>
+          <label class="week-picker-wrap" for="week-picker">
+            <span>PROGRAM HETE</span>
+            <select id="week-picker" aria-label="Programhét kiválasztása"></select>
+          </label>
+        </div>
+        <div id="week-summary" class="week-summary" aria-live="polite">
+          <div class="skeleton skeleton-wide"></div>
+          <div class="skeleton skeleton-short"></div>
+        </div>
+        <div id="workout-list" class="workout-list" aria-live="polite">
+          <div class="skeleton workout-skeleton"></div>
+          <div class="skeleton workout-skeleton"></div>
+          <div class="skeleton workout-skeleton"></div>
+        </div>
+        <div id="load-error" class="load-error" hidden>
+          <strong>Most nem sikerült betölteni az edzéseket.</strong>
+          <span>Frissítsd az oldalt, vagy próbáld meg később.</span>
+          <button class="button button-outline" id="retry-button" type="button">Újrapróbálom</button>
+        </div>
+      </section>
+      <section class="bottom-note">
+        <span class="bottom-note-icon">✳</span>
+        <div><strong>Move well. Get stronger. Stay consistent.</strong><p>A gyakorlatnevekre koppintva megnyílik a hozzájuk tartozó bemutató.</p></div>
+      </section>
+    </main>
+    <footer class="footer">
+      <span>© <span id="year"></span> CROSSFIT TRAINING</span>
+      <span>BUILT FOR THE WORK</span>
+    </footer>
+  </div>
+</body>
+</html>
