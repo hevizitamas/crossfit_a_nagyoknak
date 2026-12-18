@@ -2,7 +2,7 @@
 <html lang="hu">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111511">
-<title>Edzői szerkesztő | CrossFit Training</title>
+<title>Edzői szerkesztő | CrossGym Trec</title>
 <link rel="stylesheet" href="styles.css">
 <style>
 .editor-wrap{max-width:980px;margin:48px auto 80px}.editor-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:26px}.editor-head h1{font:700 clamp(38px,6vw,62px)/1 "Space Grotesk",sans-serif;letter-spacing:-3px;margin:0}.editor-head p{color:var(--muted);max-width:520px;font-size:13px}.editor-toolbar{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0}.ed-btn{border:1px solid var(--line);border-radius:9px;padding:10px 14px;background:var(--panel2);color:var(--text);font:700 12px "DM Sans",sans-serif;cursor:pointer}.ed-btn.primary{background:var(--lime);color:#182014;border-color:var(--lime)}.ed-btn.danger{color:#ff9b80;border-color:#754d3f}.ed-btn:disabled{opacity:.5;cursor:wait}.editor-panel{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:20px;margin:15px 0}.panel-title{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px}.panel-title h2{font:700 20px "Space Grotesk",sans-serif;margin:0}.field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field{display:flex;flex-direction:column;gap:5px;min-width:0}.field.full{grid-column:1/-1}.field label{font-size:10px;letter-spacing:1px;color:var(--muted);font-weight:800}.field input,.field textarea,.field select{width:100%;background:#111711;border:1px solid var(--line);border-radius:8px;color:var(--text);padding:10px 11px;font:13px "DM Sans",sans-serif;min-width:0}.field textarea{min-height:64px;resize:vertical}.workout-editor{border:1px solid var(--line);border-radius:13px;margin:14px 0;overflow:hidden}.workout-editor-head{display:flex;justify-content:space-between;align-items:center;padding:13px 15px;background:#202820}.workout-editor-head strong{font:700 15px "Space Grotesk",sans-serif}.workout-editor-body{padding:15px}.block-editor{border:1px solid #394438;border-radius:11px;padding:14px;margin:14px 0;background:#171d17}.block-editor-head,.exercise-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.block-editor-head strong{font-size:12px;color:var(--lime);letter-spacing:.8px}.exercise-row{display:grid;grid-template-columns:1fr 1fr 1.4fr auto;gap:8px;align-items:end;padding:10px 0;border-top:1px solid var(--line)}.exercise-row .field label{font-size:9px}.tiny-btn{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:7px;padding:8px 10px;cursor:pointer;font-size:11px}.status{font-size:12px;color:var(--muted);padding:10px 0;min-height:22px}.status.ok{color:var(--lime)}.status.err{color:#ff9b80}.json-box{width:100%;min-height:180px;background:#0b100b;border:1px solid var(--line);border-radius:10px;color:#d5e0cf;padding:12px;font:11px/1.5 ui-monospace,monospace}.help{font-size:11px;color:var(--muted);line-height:1.6}.current-pill{font-size:9px;color:var(--lime);border:1px solid #657b42;padding:4px 8px;border-radius:50px}
@@ -11,7 +11,7 @@
 </head>
 <body>
 <div class="site-shell">
-<header class="topbar"><a class="brand" href="./"><span class="brand-mark">CF</span><span class="brand-name">TRAINING<span>COACH WORKSPACE</span></span></a><a href="./" class="topbar-tag">↗ SPORTOLÓI OLDAL</a></header>
+<header class="topbar"><a class="brand" href="./" aria-label="CrossGym Trec kezdőlap"><span class="brand-logo-frame"><img class="brand-logo" src="assets/crossgym-trec-logo.svg" alt="CrossGym Trec logó"></span><span class="brand-name">CROSSGYM TREC<span>COACH WORKSPACE</span></span></a><a href="./" class="topbar-tag">↗ SPORTOLÓI OLDAL</a></header>
 <main class="editor-wrap">
 <div class="editor-head"><div><p class="eyebrow">COACH WORKSPACE / EDITOR</p><h1>Edzés szerkesztő<span style="color:var(--lime)">.</span></h1><p>Töltsd ki az edzéseket blokkonként. A gyakorlatokhoz videólinket is adhatsz. A végén egyetlen lépésben előkészítjük a publikálást.</p></div><span class="current-pill">ADMIN FELÜLET</span></div>
 <div class="editor-toolbar"><button class="ed-btn" id="reload">↻ Adatok újratöltése</button><button class="ed-btn" id="new-week">＋ Új hét</button><button class="ed-btn" id="add-workout">＋ Edzés hozzáadása</button><button class="ed-btn primary" id="prepare">Mentés előkészítése ↗</button></div>
@@ -37,7 +37,7 @@
 <p class="help">A GitHub szerkesztéshez be kell jelentkezned a saját fiókoddal. A sportolói oldal nem kap szerkesztési jogosultságot.</p>
 </section>
 </main>
-<footer class="footer"><span>CROSSFIT TRAINING · COACH EDITOR</span><span>PRIVATE WRITE ACCESS</span></footer>
+<footer class="footer"><span>CROSSGYM TREC · COACH EDITOR</span><span>PRIVATE WRITE ACCESS</span></footer>
 </div>
 <script>
 (()=> {

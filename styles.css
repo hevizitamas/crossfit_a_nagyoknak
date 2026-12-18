@@ -79,3 +79,15 @@ details[open] .chevron{transform:rotate(45deg)}
 @media(max-width:850px){.workout-list{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:340px}.hero-art{transform:scale(.85)}}
 @media(max-width:620px){.site-shell{padding:0 18px}.topbar{height:67px}.topbar-tag{font-size:8px;letter-spacing:1px}.brand-name{font-size:12px}.brand-mark{width:34px;height:34px}.hero{grid-template-columns:1fr;padding:48px 0 24px}.hero h1{font-size:65px;letter-spacing:-4px}.hero-art{height:205px;margin-top:5px;transform:scale(.76)}.art-index{right:12%;bottom:0}.section-heading{align-items:flex-start;flex-direction:column}.week-picker-wrap{width:100%}.week-picker-wrap select{width:100%}.workout-list{grid-template-columns:1fr}.workout-card{border-radius:15px}.workout-description{min-height:0}.week-section{padding:40px 0}.bottom-note{padding:16px}.footer{font-size:8px;letter-spacing:1px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* CrossGym Trec identity and gym-floor background */
+body{position:relative;isolation:isolate}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(180deg,rgba(9,13,9,.76) 0%,rgba(9,13,9,.84) 48%,rgba(9,13,9,.93) 100%),url("assets/crossgym-terem-hatter.webp");background-size:cover;background-position:center 42%;background-repeat:no-repeat}
+.site-shell{position:relative;z-index:1}
+.brand{gap:12px}
+.brand-logo-frame{width:48px;height:54px;padding:3px;display:grid;place-items:center;flex:none;overflow:hidden;border-radius:8px;background:#efedeb;border:1px solid #ffffff24;box-shadow:0 5px 18px #0005}
+.brand-logo{display:block;width:100%;height:100%;object-fit:contain}
+.brand-name{font-size:14px;letter-spacing:1.45px}
+.brand-name span{font-size:9px;letter-spacing:2px}
+.workout-card,.editor-panel{background:rgba(25,31,25,.94)}
+@media(max-width:620px){.brand-logo-frame{width:42px;height:47px}.brand-name{font-size:12px;letter-spacing:1.1px}.brand-name span{font-size:8px;letter-spacing:1.5px}body::before{background-position:57% center}}
