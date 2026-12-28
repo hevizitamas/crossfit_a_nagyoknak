@@ -25,9 +25,9 @@
     const hasDemo = href !== "#";
     return `
       <div class="exercise">
-        <div>
-          <div class="exercise-name">${hasDemo ? `<a class="movement-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(exercise.name)}</a>` : escapeHtml(exercise.name)}</div>
-          ${exercise.detail ? `<div class="exercise-detail">${escapeHtml(exercise.detail)}</div>` : ""}
+        <div class="exercise-line">
+          ${exercise.detail ? `<span class="exercise-detail">${escapeHtml(exercise.detail)}</span>` : ""}
+          <span class="exercise-name">${hasDemo ? `<a class="movement-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(exercise.name)}</a>` : escapeHtml(exercise.name)}</span>
         </div>
         ${hasDemo ? `<a class="demo-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">VIDEÓ ↗</a>` : ""}
       </div>`;
@@ -43,7 +43,23 @@
         </summary>
         <div class="block-content">
           ${block.instructions ? `<p class="block-note">${escapeHtml(block.instructions)}</p>` : ""}
-          ${exercises.map(renderExercise).join("")}
+          ${(() => {
+            let html = "";
+            let currentGroup = null;
+            let groupOpen = false;
+            exercises.forEach((exercise) => {
+              const nextGroup = exercise.group || null;
+              if (nextGroup !== currentGroup) {
+                if (groupOpen) html += "</div>";
+                currentGroup = nextGroup;
+                groupOpen = Boolean(currentGroup);
+                if (groupOpen) html += `<div class="exercise-group"><div class="exercise-group-label">${escapeHtml(currentGroup)}</div>`;
+              }
+              html += renderExercise(exercise);
+            });
+            if (groupOpen) html += "</div>";
+            return html;
+          })()}
         </div>
       </details>`;
   };
