@@ -27,7 +27,7 @@
       <div class="exercise">
         <div class="exercise-line">
           ${exercise.detail ? `<span class="exercise-detail">${escapeHtml(exercise.detail)}</span>` : ""}
-          <span class="exercise-name">${hasDemo ? `<a class="movement-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(exercise.name)}</a>` : escapeHtml(exercise.name)}</span>
+          <span class="exercise-name">${hasDemo ? `<a class="movement-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(exercise.name)}</a>` : escapeHtml(exercise.name)}${exercise.suffix ? ` <span class="exercise-detail">${escapeHtml(exercise.suffix)}</span>` : ""}</span>
         </div>
         ${hasDemo ? `<a class="demo-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">VIDEÓ ↗</a>` : ""}
       </div>`;
@@ -53,7 +53,10 @@
                 if (groupOpen) html += "</div>";
                 currentGroup = nextGroup;
                 groupOpen = Boolean(currentGroup);
-                if (groupOpen) html += `<div class="exercise-group"><div class="exercise-group-label">${escapeHtml(currentGroup)}</div>`;
+                if (groupOpen) {
+                  const firstInGroup = exercise;
+                  html += `<div class="exercise-group">${firstInGroup.groupLabel ? `<div class="exercise-group-label">${escapeHtml(firstInGroup.groupLabel)}</div>` : ""}`;
+                }
               }
               html += renderExercise(exercise);
             });
