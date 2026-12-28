@@ -33,10 +33,10 @@
       </div>`;
   };
 
-  const renderBlock = (block, index) => {
+  const renderBlock = (block) => {
     const exercises = Array.isArray(block.exercises) ? block.exercises : [];
     return `
-      <details class="block" ${index === 0 ? "open" : ""}>
+      <details class="block">
         <summary>
           <span><span class="block-title">${escapeHtml(block.title)}</span>${block.subtitle ? `<span class="block-subtitle">${escapeHtml(block.subtitle)}</span>` : ""}</span>
           <span class="chevron">＋</span>
@@ -49,17 +49,11 @@
   };
 
   const renderWorkout = (workout, index) => {
-    const tags = (workout.tags || []).map(tag => `<span class="tag">${escapeHtml(tag)}</span>`).join("");
     return `
       <article class="workout-card">
         <div class="workout-top">
           <span class="day-label">${escapeHtml(workout.day || "EDZÉS")}</span>
           <span class="workout-number">SESSION 0${index + 1}</span>
-        </div>
-        <div class="workout-body">
-          <h3>${escapeHtml(workout.title)}</h3>
-          <p class="workout-description">${escapeHtml(workout.description || "")}</p>
-          <div class="workout-tags">${tags}</div>
         </div>
         ${(workout.blocks || []).map(renderBlock).join("")}
       </article>`;
