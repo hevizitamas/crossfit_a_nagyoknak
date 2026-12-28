@@ -1,4 +1,4 @@
-:root{--bg:#111511;--panel:#191f19;--panel2:#202820;--line:#303a30;--text:#f4f4ec;--muted:#a1aa9e;--lime:#c8f169;--lime-dark:#8da943;--orange:#ff9569;--radius:18px}
+:root{--bg:#111511;--panel:#191f19;--panel2:#202820;--line:#303a30;--text:#f4f4ec;--muted:#a1aa9e;--lime:#a64a52;--lime-dark:#78323a;--orange:#ff9569;--radius:18px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",Arial,sans-serif;line-height:1.55}
@@ -10,7 +10,7 @@ a{color:inherit}
 .brand-name{font-family:"Space Grotesk",sans-serif;font-size:14px;font-weight:700;letter-spacing:1.2px;line-height:1.15}
 .brand-name span{display:block;color:var(--muted);font-size:9px;letter-spacing:2.1px;margin-top:4px}
 .topbar-tag{font-size:10px;letter-spacing:1.7px;color:var(--muted);display:flex;align-items:center;gap:9px}
-.live-dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px #c8f1698c}
+.live-dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px #a64a528c}
 .hero{min-height:390px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;padding:56px 0 48px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
 .eyebrow{font-size:10px;letter-spacing:2.6px;color:var(--lime);font-weight:800;margin:0 0 15px}
 .hero h1{font-family:"Space Grotesk",sans-serif;font-size:clamp(54px,7vw,86px);line-height:.94;letter-spacing:-5px;margin:0;font-weight:700}
@@ -22,8 +22,8 @@ a{color:inherit}
 .hero-art{height:300px;position:relative;display:grid;place-items:center}
 .art-ring{position:absolute;border:1px solid #62734755;border-radius:50%;transform:rotate(-25deg)}
 .ring-one{width:265px;height:265px}
-.ring-two{width:220px;height:310px;transform:rotate(38deg);border-color:#c8f16945}
-.art-center{width:184px;height:184px;border-radius:50%;background:var(--lime);color:#192016;display:flex;flex-direction:column;justify-content:center;align-items:center;transform:rotate(-8deg);box-shadow:0 0 70px #c8f16922}
+.ring-two{width:220px;height:310px;transform:rotate(38deg);border-color:#a64a5245}
+.art-center{width:184px;height:184px;border-radius:50%;background:var(--lime);color:#192016;display:flex;flex-direction:column;justify-content:center;align-items:center;transform:rotate(-8deg);box-shadow:0 0 70px #a64a5222}
 .art-center span{font-size:9px;letter-spacing:3px;font-weight:800}
 .art-center strong{font-family:"Space Grotesk",sans-serif;font-size:30px;line-height:.89;letter-spacing:-1.6px;text-align:center;margin-top:8px}
 .art-index{position:absolute;right:9%;bottom:18px;color:var(--muted);font-size:10px;letter-spacing:2px}
@@ -38,7 +38,7 @@ select{appearance:none;background:var(--panel);border:1px solid var(--line);bord
 .week-summary{display:flex;align-items:center;gap:13px;margin:0 0 22px;color:var(--muted);font-size:12px;flex-wrap:wrap}
 .week-summary strong{color:var(--text);font-weight:700}
 .summary-divider{height:4px;width:4px;background:var(--lime);border-radius:50%}
-.demo-label{border:1px solid #c8f16955;color:var(--lime);border-radius:100px;padding:3px 8px;font-size:9px;letter-spacing:1.2px;font-weight:800}
+.demo-label{border:1px solid #a64a5255;color:var(--lime);border-radius:100px;padding:3px 8px;font-size:9px;letter-spacing:1.2px;font-weight:800}
 .workout-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
 .workout-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;min-width:0;transition:border-color .2s,transform .2s}
 .workout-card:hover{border-color:#748d4a;transform:translateY(-2px)}
@@ -65,7 +65,7 @@ details[open] .chevron{transform:rotate(45deg)}
 .demo-link{white-space:nowrap;text-decoration:none;border:1px solid #5b7040;color:var(--lime);border-radius:6px;padding:5px 7px;font-size:9px;font-weight:800;letter-spacing:.5px}
 .demo-link:hover{background:var(--lime);color:#182014}
 .bottom-note{border:1px solid var(--line);border-radius:var(--radius);padding:19px 22px;display:flex;align-items:center;gap:15px;background:linear-gradient(110deg,#1d261b,#171c17)}
-.bottom-note-icon{width:35px;height:35px;display:grid;place-items:center;border-radius:50%;background:#c8f1691c;color:var(--lime);font-size:20px;flex:none}
+.bottom-note-icon{width:35px;height:35px;display:grid;place-items:center;border-radius:50%;background:#a64a521c;color:var(--lime);font-size:20px;flex:none}
 .bottom-note strong{font-size:12px;letter-spacing:.3px}
 .bottom-note p{font-size:11px;color:var(--muted);margin:3px 0 0}
 .footer{min-height:70px;margin-top:42px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;color:#778174;font-size:9px;letter-spacing:1.5px}
@@ -82,7 +82,7 @@ details[open] .chevron{transform:rotate(45deg)}
 
 /* CrossGym Trec identity and gym-floor background */
 body{position:relative;isolation:isolate}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(180deg,rgba(9,13,9,.76) 0%,rgba(9,13,9,.84) 48%,rgba(9,13,9,.93) 100%),url("assets/crossgym-terem-hatter.webp");background-size:cover;background-position:center 42%;background-repeat:no-repeat}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(180deg,rgba(16,10,12,.82) 0%,rgba(16,10,12,.88) 48%,rgba(16,10,12,.95) 100%),url("assets/crossgym-terem-hatter.webp");background-size:cover;background-position:center 42%;background-repeat:no-repeat}
 .site-shell{position:relative;z-index:1}
 .brand{gap:12px}
 .brand-logo-frame{width:48px;height:54px;padding:3px;display:grid;place-items:center;flex:none;overflow:hidden;border-radius:8px;background:#efedeb;border:1px solid #ffffff24;box-shadow:0 5px 18px #0005}
@@ -91,3 +91,35 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .brand-name span{font-size:9px;letter-spacing:2px}
 .workout-card,.editor-panel{background:rgba(25,31,25,.94)}
 @media(max-width:620px){.brand-logo-frame{width:42px;height:47px}.brand-name{font-size:12px;letter-spacing:1.1px}.brand-name span{font-size:8px;letter-spacing:1.5px}body::before{background-position:57% center}}
+
+/* Minimal athlete view: logo first, workouts immediately below */
+body{background:#120e10}
+.site-shell{max-width:1180px}
+.topbar{height:112px;justify-content:center;border-bottom:1px solid #3a2a2e}
+.brand{justify-content:center}
+.brand-logo-frame{width:82px;height:88px;padding:4px;border-radius:10px}
+.brand-logo{object-fit:contain}
+.hero,.bottom-note,.footer{display:none!important}
+.week-section{padding:24px 0 52px}
+.section-heading{justify-content:flex-end;align-items:center;margin:0 0 18px}
+.week-picker-wrap{min-width:220px}
+.week-summary[hidden]{display:none!important}
+.week-summary{display:none!important}
+.workout-number{display:none}
+.workout-card{background:rgba(27,21,23,.96);border-color:#3a2a2e}
+.workout-card:hover{border-color:#87404a}
+.tag{background:#302226;color:#d9c9cb}
+details.block{border-color:#3a2a2e}
+.exercise{border-color:#38292d}
+.demo-link{border-color:#87404a;color:#c66b73}
+.demo-link:hover{background:#a64a52;color:#fff}
+select{background-color:#1d1719;border-color:#493237}
+.load-error{border-color:#75414a}
+.button-outline{border-color:#a64a52;color:#c66b73}
+@media(max-width:620px){
+ .topbar{height:100px}
+ .brand-logo-frame{width:76px;height:82px}
+ .week-section{padding:18px 0 36px}
+ .section-heading{align-items:stretch}
+ .week-picker-wrap{min-width:0}
+}
