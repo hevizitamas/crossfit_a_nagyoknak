@@ -27,32 +27,38 @@
                 {
                   "name": "Dumbbell Snatch",
                   "detail": "10 ismétlés",
-                  "demoUrl": "https://www.youtube.com/results?search_query=dumbbell+snatch+crossfit+demo"
+                  "demoUrl": "https://www.youtube.com/results?search_query=dumbbell+snatch+crossfit+demo",
+                  "group": "1. MUNKASZAKASZ"
                 },
                 {
                   "name": "Wall Ball",
                   "detail": "15 ismétlés",
-                  "demoUrl": "https://www.youtube.com/results?search_query=wall+ball+crossfit+demo"
+                  "demoUrl": "https://www.youtube.com/results?search_query=wall+ball+crossfit+demo",
+                  "group": "1. MUNKASZAKASZ"
                 },
                 {
                   "name": "SkiErg",
                   "detail": "Max cal · a fennmaradó időben",
-                  "demoUrl": "https://www.youtube.com/results?search_query=Concept2+SkiErg+technique"
+                  "demoUrl": "https://www.youtube.com/results?search_query=Concept2+SkiErg+technique",
+                  "group": "1. MUNKASZAKASZ"
                 },
                 {
                   "name": "Burpee",
                   "detail": "6 ismétlés",
-                  "demoUrl": "https://www.youtube.com/results?search_query=burpee+crossfit+demo"
+                  "demoUrl": "https://www.youtube.com/results?search_query=burpee+crossfit+demo",
+                  "group": "2. MUNKASZAKASZ"
                 },
                 {
                   "name": "American Kettlebell Swing",
                   "detail": "12 ismétlés",
-                  "demoUrl": "https://www.youtube.com/results?search_query=american+kettlebell+swing+demo"
+                  "demoUrl": "https://www.youtube.com/results?search_query=american+kettlebell+swing+demo",
+                  "group": "2. MUNKASZAKASZ"
                 },
                 {
                   "name": "Row",
                   "detail": "Max cal · a fennmaradó időben",
-                  "demoUrl": "https://www.youtube.com/results?search_query=Concept2+rowing+technique"
+                  "demoUrl": "https://www.youtube.com/results?search_query=Concept2+rowing+technique",
+                  "group": "2. MUNKASZAKASZ"
                 }
               ]
             },
